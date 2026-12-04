@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LapCompare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>LapCompare</h1>
+        <p>Compare laptops and choose the right one</p>
+    </header>
+    <main>
+        <section class="compare-box">
+            <h2>Compare Laptops</h2>
+            <p>Select two laptops to compare their specifications.</p>
+            <div class="laptop-selection">
+                <div>
+                    <label for="laptop1">First Laptop</label>
+                    <select id="laptop1">
+                        <option value="">Select Laptop</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="laptop2">Second Laptop</label>
+                    <select id="laptop2">
+                        <option value="">Select Laptop</option>
+                    </select>
+                </div>
+            </div>
+            <button id="compareBtn">Compare Now</button>
+            <p id="error"></p>
+        </section>
+        <section class="result-box">
+            <h2>Comparison Results</h2>
+            <div id="comparison">
+                <p class="message">Select two laptops to view their comparison.</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>LapCompare | Find the laptop that suits you</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

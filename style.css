@@ -1,0 +1,137 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+header {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+header h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+header p {
+    color: #cbd5e1;
+}
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+.compare-box, .result-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+.compare-box {
+    text-align: center;
+}
+h2 {
+    color: #172554;
+    margin-bottom: 15px;
+}
+.compare-box > p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+.laptop-selection {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+.laptop-selection div {
+    flex: 1;
+    text-align: left;
+}
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: white;
+}
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #1d4ed8;
+}
+#error {
+    color: #dc2626;
+    margin-top: 15px;
+}
+.result-box {
+    margin-top: 30px;
+    overflow-x: auto;
+}
+.result-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+.message {
+    text-align: center;
+    color: #64748b;
+    padding: 20px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+th, td {
+    padding: 15px;
+    border: 1px solid #e2e8f0;
+}
+th {
+    background-color: #172554;
+    color: white;
+}
+td:first-child {
+    font-weight: bold;
+    background-color: #eff6ff;
+}
+.winner {
+    background-color: #dcfce7;
+    color: #166534;
+    font-weight: bold;
+}
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+@media (max-width: 600px) {
+    .laptop-selection {
+        flex-direction: column;
+    }
+    header h1 {
+        font-size: 27px;
+    }
+    .compare-box, .result-box {
+        padding: 20px;
+    }
+}
