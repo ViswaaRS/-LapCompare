@@ -1,47 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LapCompare</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LapCompare | Laptop Finder</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>LapCompare</h1>
-        <p>Compare laptops and choose the right one</p>
-    </header>
-    <main>
-        <section class="compare-box">
-            <h2>Compare Laptops</h2>
-            <p>Select two laptops to compare their specifications.</p>
-            <div class="laptop-selection">
-                <div>
-                    <label for="laptop1">First Laptop</label>
-                    <select id="laptop1">
-                        <option value="">Select Laptop</option>
-                    </select>
-                </div>
-                <div>
-                    <label for="laptop2">Second Laptop</label>
-                    <select id="laptop2">
-                        <option value="">Select Laptop</option>
-                    </select>
-                </div>
-            </div>
-            <button id="compareBtn">Compare Now</button>
-            <p id="error"></p>
-        </section>
-        <section class="result-box">
-            <h2>Comparison Results</h2>
-            <div id="comparison">
-                <p class="message">Select two laptops to view their comparison.</p>
-            </div>
-        </section>
-    </main>
-    <footer>
-        <p>LapCompare | Find the laptop that suits you</p>
-    </footer>
-    <script src="script.js"></script>
+<header class="topbar">
+<a class="brand" href="#"><span class="brand-mark">L</span> lapcompare<span class="dot">.</span></a>
+<p class="top-label">TECH / COMPARE / CHOOSE</p>
+</header>
+<main class="container">
+<section class="hero">
+<div class="hero-copy">
+<p class="eyebrow">YOUR NEXT LAPTOP STARTS HERE</p>
+<h1>Two laptops.<br><span>One smart choice.</span></h1>
+<p class="subtitle">Put the specs side by side. Find the one that makes sense for you.</p>
+</div>
+<div class="hero-art">
+<div class="art-circle"></div>
+<div class="laptop-art">
+<div class="screen"><span>LC<span class="art-dot">.</span></span></div>
+<div class="base"></div>
+</div>
+<p class="art-caption">MAKE YOUR PICK</p>
+</div>
+</section>
+<section class="compare-panel">
+<div class="panel-top">
+<div>
+<p class="eyebrow">01 / SELECT DEVICES</p>
+<h2>Build your comparison</h2>
+</div>
+<div class="step-count">01 <span>—</span> 02</div>
+</div>
+<div class="selection-area">
+<div class="select-box">
+<label for="laptop1">LAPTOP ONE</label>
+<select id="laptop1">
+<option value="">Choose a laptop</option>
+</select>
+</div>
+<div class="versus">VS</div>
+<div class="select-box">
+<label for="laptop2">LAPTOP TWO</label>
+<select id="laptop2">
+<option value="">Choose a laptop</option>
+</select>
+</div>
+</div>
+<button id="compareBtn">Compare devices <span>↗</span></button>
+<p id="error"></p>
+</section>
+<section id="comparison" class="result-section"></section>
+<footer>
+<p>BUILT TO MAKE TECH CHOICES EASIER</p>
+<span>LapCompare © 2026</span>
+</footer>
+</main>
+<script src="script.js"></script>
 </body>
 </html>
